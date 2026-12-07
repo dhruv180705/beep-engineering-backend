@@ -4,13 +4,29 @@ A small Python job feed and FastAPI service. `jobfeed/feed.py` cleans `data/jobs
 
 ## Setup
 
+1. Create a virtual environment:
+
 ```bash
 python -m venv .venv
-# Windows (PowerShell):
-.venv\Scripts\Activate.ps1
-# macOS / Linux:
-# source .venv/bin/activate
+```
 
+2. Activate the virtual environment:
+
+Windows (PowerShell):
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+macOS / Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+3. Install requirements:
+
+```bash
 pip install -r requirements.txt
 ```
 
